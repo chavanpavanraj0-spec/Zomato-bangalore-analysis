@@ -7,11 +7,10 @@ Analyzed 51,000+ Zomato restaurant records from Bangalore to uncover insights on
 - **Source:** Kaggle - Zomato Bangalore Restaurants
 - **Records:** 51,717 (after cleaning: 41,410)
 - **Columns:** 17 (after cleaning: 13)
-
+- **https://www.kaggle.com/datasets/himanshupoddar/zomato-bangalore-restaurants
 ## 🛠️ Tools & Technologies
 - Python
 - Pandas
-- NumPy
 - Matplotlib
 - Seaborn
 - Jupyter Notebook
